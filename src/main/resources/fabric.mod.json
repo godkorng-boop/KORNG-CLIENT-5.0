@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "korngclient",
+  "version": "${version}",
+  "name": "KORNG CLIENT 5.0",
+  "description": "KORNG CLIENT 5.0: Black-and-gold PvP client with searchable module catalog, favorites, themes, profiles, and safe config import/export foundation.",
+  "authors": [
+    "KORNG"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.korng.client.KorngClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
